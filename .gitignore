@@ -1,0 +1,35 @@
+# Nur Code gehört ins Repo: keine Berichte, keine fertigen Dateien
+*.docx
+*.doc
+*.pdf
+*.pages
+~$*
+*.apk
+*.aab
+*.bin
+*.elf
+
+# Geheimnisse
+.env
+.env.*
+!.env.example
+firebase*.json
+google-services.json
+*serviceaccount*.json
+*-firebase-adminsdk-*.json
+*.jks
+*.keystore
+*.key
+*.pem
+*.p8
+*.p12
+
+# Daten und Abhängigkeiten
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+
+# System
+.DS_Store
+._*
